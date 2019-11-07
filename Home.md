@@ -1,7 +1,7 @@
 Benjamin Hobbs and Brad Bi. Contact email is bhobbs@eng.ucsd.edu and zebi@eng.ucsd.edu.
 # Assignment 1
 
-[Home](https://bitbucket.org/bradbi1/team-b/wiki/Home)
+
 
 [ASSIGNMENT 1 PROBLEM 3 Push button on GPIO with de-bounce](https://www.youtube.com/watch?v=VjZMTKZyi1Q)
 
@@ -15,7 +15,7 @@ Benjamin Hobbs and Brad Bi. Contact email is bhobbs@eng.ucsd.edu and zebi@eng.uc
 
 # Assignment 2
 
-[Home](https://bitbucket.org/bradbi1/team-b/wiki/Home)
+
 
 [ASSIGNMENT 2 PROBLEM 4 Printing Text on oLED](https://www.youtube.com/watch?v=eMevpT2vSqY)
 
@@ -40,7 +40,7 @@ The priority scheduler just made up of three circular buffer with three priority
 
 # Assignment 3
 
-[Home](https://bitbucket.org/bradbi1/team-b/wiki/Home)
+
 
 [ASSIGNMENT 3 Mode 1: Location](https://www.youtube.com/watch?v=VUJB_ZV4IAE)
 
@@ -50,7 +50,6 @@ The priority scheduler just made up of three circular buffer with three priority
 
 # Assignment 4
 
-[Home](https://bitbucket.org/bradbi1/team-b/wiki/Home)
 
 [ASSIGNMENT 4 Robot Wireless Control](https://www.youtube.com/watch?v=6r4jd3qHkXo)
 
@@ -58,7 +57,7 @@ WES 237A
 TEAM B
 Brad Bi / Ben Hobbs
 
-# Project description #
+## Project description 
 ** Name: Mailbot**
 ### Description: 
 Line Follower Robot will be able to follow a set path up to a certain destination. Once it reaches that destination, it will know to stop and wait for a package. Upon reception of package, it will route its way back to the origin. Once it has successfully delivered its package to the origin, it will play a song to indicate the package is ready for pickup.
