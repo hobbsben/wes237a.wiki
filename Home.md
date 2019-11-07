@@ -1,4 +1,5 @@
 Benjamin Hobbs and Brad Bi. Contact email is bhobbs@eng.ucsd.edu and zebi@eng.ucsd.edu.
+# Assignment 1
 
 [Home](https://bitbucket.org/bradbi1/team-b/wiki/Home)
 
@@ -12,7 +13,7 @@ Benjamin Hobbs and Brad Bi. Contact email is bhobbs@eng.ucsd.edu and zebi@eng.uc
 
 [ASSIGNMENT 1 PROBLEM 8: Radar Station](https://www.youtube.com/watch?v=5Kkx-P2aWw)
 
-Benjamin Hobbs and Brad Bi. Contact email is bhobbs@eng.ucsd.edu and zebi@eng.ucsd.edu.
+# Assignment 2
 
 [Home](https://bitbucket.org/bradbi1/team-b/wiki/Home)
 
@@ -37,7 +38,7 @@ The priority scheduler just made up of three circular buffer with three priority
 5. Move the motor - P3: This is a P3 task that will continuously run and re-add itself to the P3 queue after it  finishes every time. This is the base task and should always be running if there is nothing else ahead of it. However, this isn't as time sensitive and user-impacting like the other if it gets pushed back by other tasks.
 
 
-Benjamin Hobbs and Brad Bi. Contact email is bhobbs@eng.ucsd.edu and zebi@eng.ucsd.edu.
+# Assignment 3
 
 [Home](https://bitbucket.org/bradbi1/team-b/wiki/Home)
 
@@ -47,7 +48,7 @@ Benjamin Hobbs and Brad Bi. Contact email is bhobbs@eng.ucsd.edu and zebi@eng.uc
 
 [ASSIGNMENT 3 Mode 3: Wander](https://www.youtube.com/watch?v=aP4JqMav4oI)
 
-Benjamin Hobbs and Brad Bi. Contact email is bhobbs@eng.ucsd.edu and zebi@eng.ucsd.edu.
+# Assignment 4
 
 [Home](https://bitbucket.org/bradbi1/team-b/wiki/Home)
 
