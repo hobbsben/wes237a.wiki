@@ -2,7 +2,6 @@ Benjamin Hobbs and Brad Bi. Contact email is bhobbs@eng.ucsd.edu and zebi@eng.uc
 # Assignment 1
 
 
-
 [ASSIGNMENT 1 PROBLEM 3 Push button on GPIO with de-bounce](https://www.youtube.com/watch?v=VjZMTKZyi1Q)
 
 [ASSIGNMENT 1 PROBLEM 4: Ultrasonic Sensor](https://www.youtube.com/watch?v=375FpHQOrA4)
@@ -62,7 +61,7 @@ Brad Bi / Ben Hobbs
 ### Description: 
 Line Follower Robot will be able to follow a set path up to a certain destination. Once it reaches that destination, it will know to stop and wait for a package. Upon reception of package, it will route its way back to the origin. Once it has successfully delivered its package to the origin, it will play a song to indicate the package is ready for pickup.
 
-# Achievable milestones #
+## Achievable milestones #
 1. Set up the IR sensors to detect a line.
 a.Set up robot to be able to follow a straight line once robot is placed on path.
 b.Set up the robot to stop when detecting a “T” in the pathing.
@@ -88,7 +87,7 @@ c.Memorize the correct/shortest route to come back to origin.
  	
 ![Screen Shot 2018-03-03 at 11.02.34.png](https://bitbucket.org/repo/kMR8aag/images/1185725076-Screen%20Shot%202018-03-03%20at%2011.02.34.png)
 
-# Planned approach / division of work #
+## Planned approach / division of work #
 Team B’s approach to the MAILBOT line following robot will be a two pronged approach: 
 	
 1. Establishing the sensors on the mbed. When the IR has detected the line, create conditions on what kind of data to send. In combination with this, make sure to check for stop markers and package receptions.  
@@ -96,52 +95,33 @@ Team B’s approach to the MAILBOT line following robot will be a two pronged ap
 2. Sending sensor data to iRobot and moving/playing music in accordance to mbed data sent.
 
 
-Putting Together Mechanical components/ robot - Ben
-
-IR sensor input- Brad
-
-All Device Communication - Brad + Ben
-
-Line Following Algorithm - Brad
-
-End Node Processing - Ben
-
-Intersection Processing ( T, +, k) - Ben + Brad
-
-Route Tracking - Brad
-
-Home Re-Routing - Ben
-
-Code Merging - Brad
-
-
-# Presentation Video: #
+## Presentation Video: #
 [Presentation Video](https://www.youtube.com/watch?v=E4kh7ZfIuWk)
 
-# System Architecture Diagram #
+## System Architecture Diagram #
 ![System Architecture-1.jpg](https://bitbucket.org/repo/kMR8aag/images/1420223099-System%20Architecture-1.jpg)
 
-# Flow diagrams summary: #
+## Flow diagrams summary: #
 ![Flow.jpg](https://bitbucket.org/repo/kMR8aag/images/1492215960-Flow.jpg)
 
-# Optional Features: #
+## Optional Features: #
 
-## Stretch Goal 1:  Multiple paths ##
+### Stretch Goal 1:  Multiple paths ##
 	
 Set different paths differentiated by color. User will input correct color path. Robot will search between each path, and follow the correct one.
-## Stretch Goal 2:  Memorizing Forward/Backwards pathing##
+### Stretch Goal 2:  Memorizing Forward/Backwards pathing##
 	
 Have the robot following path forward from historic data, and also follow this path backwards upon receiving package. No line will need to be displayed for neither forward, nor backtrack path.
-## Stretch Goal 3:  Email/Notification ##
+### Stretch Goal 3:  Email/Notification ##
 	Have robot Email users when package has been delivered to origin.
-## Stretch Goal 4: OLED ##
+### Stretch Goal 4: OLED ##
 a.	“Searching for line”
 b.	“Line Detected”
 c.	“Package Received”
 d.	“Backtracking”
 e.	“Package Delivered”
 
-# Equipment requirements #
+## Equipment requirements #
 For Equipment requirements, Team B has proactively purchased their own supplies. However, we are hoping to receive compensation. In combination with the IR sensors showed in the picture below, we also will be using the standard
 1. iRobot
 2. Mbed
